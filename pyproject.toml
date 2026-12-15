@@ -19,7 +19,6 @@ Issue = "https://github.com/rcmdnk/inherit-docstring/issues"
 
 [dependency-groups]
 dev = [
-    "tomli >= 2.4.0; python_version < '3.11'",
     "pytest >= 8.0.0",
     "pytest-cov >= 7.0.0",
     "pytest-xdist >= 3.8.0",
@@ -61,6 +60,7 @@ ignore = [
     "D413", # Missing blank line after last section
     "D417",  # Missing argument descriptions in the docstring
     "ARG002", # Unused method argument
+    "CPY001", # Missing copyright notice at top of file
 ]
 
 [tool.ruff.lint.per-file-ignores]

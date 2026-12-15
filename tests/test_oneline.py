@@ -8,7 +8,7 @@ from .utils import add_indent
 class ParentOneline:
     """Parent class with oneline docstring."""
 
-    def func() -> None:
+    def func(self) -> None:
         """Function with oneline docstring."""
 
 
@@ -24,7 +24,7 @@ def test_parent_oneline_func() -> None:
 class ChildOneline(ParentOneline):
     """Child class with oneline docstring."""
 
-    def func() -> None:
+    def func(self) -> None:
         """Function with oneline docstring."""
 
 

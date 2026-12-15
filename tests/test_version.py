@@ -1,4 +1,4 @@
-import sys
+import tomllib
 from pathlib import Path
 
 import pytest
@@ -6,11 +6,6 @@ from git import Repo
 from git.exc import InvalidGitRepositoryError
 
 from inherit_docstring import __version__
-
-if sys.version_info >= (3, 11):
-    import tomllib
-else:
-    import tomli as tomllib
 
 
 def test_version() -> None:

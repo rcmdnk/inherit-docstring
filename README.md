@@ -35,7 +35,7 @@ Use inherit-docstring to streamline your documentation process, ensuring consist
 
 ## Requirement
 
-- Python >=3.9
+- Python >=3.11
 - Poetry (For development)
 
 ## Installation
